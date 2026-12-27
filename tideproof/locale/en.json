@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "TideProof",
+    "description": "Pre-submission review for a port planning and layout course design. Reads the brief, calculation book DOCX and layout PDF from the workspace; recomputes key formulas locally, checks selected inputs and conclusions against the built-in JTS 165—2025 rulepack, and writes evidence-linked HTML/Markdown reports. Ask DSH to “audit materials with TideProof”. Source files stay read-only; no network or model calls; not a structural design check or a substitute for instructor review."
+  }
+}

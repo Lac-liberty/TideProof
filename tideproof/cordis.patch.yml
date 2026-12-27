@@ -1,0 +1,4 @@
+- insert:
+    - id: tideproof
+      name: '@local/tideproof'
+      config: {}
